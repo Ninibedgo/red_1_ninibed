@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED 1: Aula Virtual Inclusiva</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ====== CABECERA Y NAVEGACIÓN ====== -->
+    <header>
+        <h1>🔹 RED 1: Aula Virtual Inclusiva “Aprender con Sentido”</h1>
+        <p>Elaborado por: NINIBED YELITZA GONZALES VILLAMIZAR</p>
+        <nav>
+            <button id="nav-home">Inicio</button>
+            <button id="nav-topic">Tema</button>
+            <button id="nav-quiz">Cuestionario</button>
+            <button id="nav-doc">Documentos</button>
+        </nav>
+        <div class="utilities">
+            <button id="contrastToggle" aria-pressed="false">Contraste</button>
+            <button id="ttsToggle">Activar TTS</button>
+        </div>
+    </header>
+
+    <!-- ====== SECCIONES ====== -->
+    <main>
+        <!-- ====== INICIO ====== -->
+        <section id="home">
+            <h2>Bienvenido al RED</h2>
+            <p>
+                Este Recurso Educativo Digital (RED) está diseñado para promover la inclusión,
+                permitiendo el acceso a contenidos visuales, auditivos y prácticos de manera interactiva.
+            </p>
+            <button id="go-topic">Comenzar</button>
+        </section>
+
+        <!-- ====== TEMA ====== -->
+        <section id="topic" style="display:none;">
+            <h2>Contenido Visual y Práctico</h2>
+            <div id="route-buttons">
+                <button id="btn-visual">Video Explicativo</button>
+                <button id="btn-audio">Podcast</button>
+                <button id="btn-practice">Laboratorio Interactivo</button>
+            </div>
+            <div id="route-content" style="margin-top:20px;"></div>
+        </section>
+
+        <!-- ====== CUESTIONARIO ====== -->
+        <section id="quiz" style="display:none;">
+            <h2>Cuestionario Interactivo</h2>
+            <div class="quiz-item">
+                <p>1. ¿Qué significa DUA?</p>
+                <div class="option" data-correct="true">Diseño Universal para el Aprendizaje</div>
+                <div class="option" data-correct="false">Documento Único Académico</div>
+                <div class="option" data-correct="false">Desarrollo de Unidades de Aprendizaje</div>
+            </div>
+            <div class="quiz-item">
+                <p>2. ¿Cuál es uno de los principios del DUA?</p>
+                <div class="option" data-correct="true">Proveer múltiples formas de representación</div>
+                <div class="option" data-correct="false">Uniformidad en la enseñanza</div>
+                <div class="option" data-correct="false">Evaluación estandarizada</div>
+            </div>
+            <div class="quiz-item">
+                <p>3. ¿Qué recurso ayuda a la práctica inclusiva?</p>
+                <div class="option" data-correct="true">Laboratorios interactivos</div>
+                <div class="option" data-correct="false">Solo lecturas en PDF</div>
+                <div class="option" data-correct="false">Exámenes escritos únicamente</div>
+            </div>
+            <div class="quiz-item">
+                <p>4. ¿Qué componente NO pertenece a los principios DUA?</p>
+                <div class="option" data-correct="true">Ignorar diferencias individuales</div>
+                <div class="option" data-correct="false">Proporcionar múltiples formas de acción y expresión</div>
+                <div class="option" data-correct="false">Fomentar la participación activa</div>
+            </div>
+            <button id="submit-quiz">Enviar</button>
+            <button id="reset-quiz">Reiniciar</button>
+            <div id="quiz-feedback" style="margin-top:10px; font-weight:bold;"></div>
+        </section>
+
+        <!-- ====== DOCUMENTOS ====== -->
+        <section id="doc" style="display:none;">
+            <h2>Documentación</h2>
+            <p>Accede a los documentos de referencia y materiales adicionales.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

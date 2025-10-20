@@ -1,0 +1,109 @@
+/* ===========================
+   ESTILO GENERAL
+=========================== */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+nav {
+    background-color: #007bff;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+nav button {
+    padding: 8px 12px;
+    border: none;
+    background-color: #ffffff;
+    color: #007bff;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background-color: #e2e6ea;
+}
+
+/* Contraste */
+.high-contrast {
+    background-color: black !important;
+    color: yellow !important;
+}
+
+.high-contrast nav button,
+.high-contrast .btn-route,
+.high-contrast .btn-primary,
+.high-contrast .btn-secondary {
+    background-color: yellow !important;
+    color: black !important;
+}
+
+/* SECCIONES */
+section {
+    padding: 20px;
+}
+
+/* BOTONES DE RUTAS */
+.btn-route {
+    margin: 5px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #17a2b8;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-route:hover {
+    background-color: #138496;
+}
+
+/* CUESTIONARIO */
+.quiz-container {
+    margin-top: 20px;
+}
+
+.quiz-item {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+.option {
+    padding: 5px 10px;
+    border: 1px solid #007bff;
+    border-radius: 5px;
+    margin: 5px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover {
+    background-color: #e2e6ea;
+}
+
+.option.selected {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.quiz-controls {
+    margin-top: 10px;
+}
+
+.quiz-feedback {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
